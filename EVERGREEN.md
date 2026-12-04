@@ -31,9 +31,11 @@ collide with its name. `scrollbarTrack` is omitted and inherits `muted`.
 Fixed colors intentionally do not adapt to terminal palettes or contrast needs.
 Pi 1.6.1 defaults to the terminal-following `system` theme; users must select
 this fixed palette explicitly. First-time setup asks only about analytics.
-Ignored stdin forces print mode on Pi 1.6.1: interactive selection, terminal
+E2E uses print mode with stdin ignored: interactive selection, terminal
 background behavior, capability negotiation, `/reload`, and `/new` are untested.
-HTML export and visual contrast are also outside automated coverage.
+This includes Pi 1.8.0's 256-color default in GNU Screen unless truecolor is
+opted in. Quote colors in lists, HTML, and LaTeX, HTML export, and visual
+contrast are also outside automated coverage.
 
 ## Tests
 `npm run test:evergreen` runs unit, integration, and e2e tests in that order.
