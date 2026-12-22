@@ -37,6 +37,8 @@ This includes Pi 1.8.0's 256-color default in GNU Screen unless truecolor is
 opted in. Quote colors in lists, HTML, and LaTeX, HTML export, and visual
 contrast are also outside automated coverage, as are interactive transcript
 rendering and non-ASCII wrapping, truncation, and overlay composition.
+Pi 1.11.0's theme-cache fixes for hidden editors or dialogs, failed previews,
+and theme file changes during `session_start` are not covered.
 
 ## Tests
 `npm run test:evergreen` runs unit, integration, and e2e tests in that order.
